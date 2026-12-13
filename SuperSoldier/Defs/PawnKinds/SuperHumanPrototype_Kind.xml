@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-    <PawnKindDef ParentName="BasePlayerPawnKind">
+    <PawnKindDef Name="SuperHumanPrototypeKind" ParentName="BasePlayerPawnKind">
         <race>Super_Human_Prototype</race>
         <defName>SuperColonistPrototype</defName>
         <label>Being of the void prototype</label>
@@ -36,5 +36,11 @@
             <li>PainCauser</li>
         </techHediffsDisallowTags>
         <initialResistanceRange>200~300</initialResistanceRange>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="SuperHumanPrototypeKind">
+        <race>Super_Human_Project_Zero</race>
+        <defName>SuperColonistProjectZero</defName>
+        <label>Project Zero</label>
     </PawnKindDef>
 </Defs>

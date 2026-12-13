@@ -714,6 +714,16 @@
 
   </ThingDef>
 
+  <ThingDef Name="ProjectZero" ParentName="SuperHumanPrototype">
+    <defName>Super_Human_Project_Zero</defName>
+    <label>Project Zero</label>
+    <statBases>
+      <MoveSpeed>4.6</MoveSpeed>
+      <CaravanRidingSpeedFactor>1</CaravanRidingSpeedFactor>
+      <CaravanBonusSpeedFactor>1</CaravanBonusSpeedFactor>
+    </statBases>
+  </ThingDef>
+
 	
   <BodyDef>
     <defName>Super_Human</defName>

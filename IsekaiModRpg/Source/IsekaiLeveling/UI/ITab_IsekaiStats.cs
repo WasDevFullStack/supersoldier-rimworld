@@ -400,7 +400,7 @@ namespace IsekaiLeveling.UI
             }
             if (Widgets.ButtonText(new Rect(fullRect.x + btnWidth + 5f, curY, btnWidth, 28f), "Isekai_Stats".Translate()))
             {
-                Find.WindowStack.Add(new Window_StatsAttribution(pawn));
+                Find.WindowStack.Add(new Window_StatsAttribution(pawn, null, quickMode: true));
             }
             if (Widgets.ButtonText(new Rect(fullRect.x + (btnWidth + 5f) * 2f, curY, btnWidth, 28f), "Isekai_SkillTree".Translate()))
             {
@@ -675,10 +675,9 @@ namespace IsekaiLeveling.UI
             if (DrawNavButton(btn2Rect, "Isekai_Stats".Translate(), true, alpha))
             {
                 // Open Stats Attribution Window (new themed version)
-                Find.WindowStack.Add(new Window_StatsAttribution(pawn));
+                Find.WindowStack.Add(new Window_StatsAttribution(pawn, null, quickMode: true));
             }
-            
-            // Button 3 - Constellation (right) - Now active!
+
             Rect btn3Rect = new Rect(startX + (btnWidth + spacing) * 2, startY, btnWidth, btnHeight);
             if (DrawNavButton(btn3Rect, "Isekai_SkillTree".Translate(), false, alpha, IsekaiTextures.ConstellationButton))
             {
